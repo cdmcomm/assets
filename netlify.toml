@@ -1,0 +1,9 @@
+[[redirects]]
+  from = "/"
+  to = "https://hcfl.gov/"
+  status = 301
+
+[[redirects]]
+  from = "/v1/*"
+  to = "https://assets.contentstack.io/v3/assets/:splat"
+  status = 301
