@@ -38,6 +38,8 @@ Deploy previews and other Netlify domains can be used to check configuration cha
 
 ## Testing
 
+For testing without relying on the `assets.hcfl.gov` DNS subdomain, use the Netlify site directly at <https://hcfl-gov-assets.netlify.app>. This URL exercises the same app routing and asset functionality.
+
 Check the root redirect and a representative asset response:
 
 ```sh
